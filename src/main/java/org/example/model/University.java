@@ -1,13 +1,13 @@
 package org.example.model;
 
-import org.example.enums.StudyProfile; // Обязательно добавьте этот импорт
+import org.example.enums.StudyProfile;
 
 public class University {
     private String id;
     private String fullName;
     private String shortName;
     private int yearOfFoundation;
-    private StudyProfile mainProfile; // Заменили String на StudyProfile
+    private StudyProfile mainProfile;
 
     public University(String id, String fullName, String shortName, int yearOfFoundation, StudyProfile mainProfile) {
         this.id = id;
